@@ -1,1 +1,1 @@
-Mimic FAQ and Documentation
+Mimic Troubleshooting, FAQ and Documentation
