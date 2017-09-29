@@ -1,1 +1,1 @@
-footer
+Mimic FAQ and Documentation
